@@ -1,20 +1,13 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { StripeProvider } from "@stripe/stripe-react-native";
+import AppNavigator from "./src/navigation/AppNavigator";
+import { CartProvider } from "./src/context/CartContext";
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <StripeProvider publishableKey="pk_test_51T3LQlDH6xgpHcqofw8VZvofNX2C623mdLPxWvIyMGka0qRQk2TJIOE4mnOoFNObeNsThuTYZRCjZS7dQvNJsMyw00kHT5IvyQ">
+      <CartProvider>
+        <AppNavigator />
+      </CartProvider>
+    </StripeProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
