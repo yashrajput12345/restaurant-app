@@ -33,6 +33,11 @@
           "merchantIdentifier": "merchant.com.restaurantapp"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "00765bed-e2d8-4b85-bb9d-9f0daccc4064"
+      }
+    }
   }
 }
